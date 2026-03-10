@@ -16,6 +16,11 @@ interface Hierarchy {
      * */
     fun depth(index: Int): Int
 
+    /**
+     * Returns a string representation of the hierarchy for easy visualization and testing.
+     *
+     * @return A formatted string representing the nodes and their depths.
+     */
     fun formatString(): String {
         return (0 until size).joinToString(
             separator = ", ",
@@ -26,9 +31,7 @@ interface Hierarchy {
 
     /**
      * Filters the nodes of this [Hierarchy] using the provided predicate while
-     * preserving the hierarchical structure.
-     *
-     * The relative ordering and depth of the remaining nodes are preserved.
+     * preserving the hierarchical structure.The relative ordering and depth of the remaining nodes are preserved.
      *
      * @param nodeIdPredicate a function that returns `true` for node IDs that
      * should be included in the resulting hierarchy.
